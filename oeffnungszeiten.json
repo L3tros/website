@@ -2,8 +2,8 @@
   "orte": {
     "moench": {
       "name": "Zum Mönchberger",
-      "stand": "2026-11-27T16:07:28.725Z",
-      "pruefung": "2026-11-27 16:45",
+      "stand": "2026-11-28T15:01:33.741Z",
+      "pruefung": "2026-11-28 15:45",
       "perioden": [
         {
           "open": {
@@ -100,8 +100,8 @@
             "minute": 0,
             "date": {
               "year": 2026,
-              "month": 11,
-              "day": 27
+              "month": 12,
+              "day": 4
             }
           },
           "close": {
@@ -110,8 +110,8 @@
             "minute": 0,
             "date": {
               "year": 2026,
-              "month": 11,
-              "day": 27
+              "month": 12,
+              "day": 4
             }
           }
         }
@@ -137,8 +137,8 @@
     },
     "deja": {
       "name": "Déjà Vu",
-      "stand": "2026-11-27T16:07:28.864Z",
-      "pruefung": "2026-11-27 09:00",
+      "stand": "2026-11-28T15:01:33.811Z",
+      "pruefung": "2026-11-28 09:00",
       "perioden": [
         {
           "open": {
@@ -174,14 +174,13 @@
             }
           },
           "close": {
-            "day": 4,
-            "hour": 23,
-            "minute": 59,
-            "truncated": true,
+            "day": 5,
+            "hour": 0,
+            "minute": 0,
             "date": {
               "year": 2026,
               "month": 12,
-              "day": 3
+              "day": 4
             }
           }
         },
@@ -192,8 +191,32 @@
             "minute": 0,
             "date": {
               "year": 2026,
+              "month": 12,
+              "day": 4
+            }
+          },
+          "close": {
+            "day": 5,
+            "hour": 23,
+            "minute": 59,
+            "truncated": true,
+            "date": {
+              "year": 2026,
+              "month": 12,
+              "day": 4
+            }
+          }
+        },
+        {
+          "open": {
+            "day": 6,
+            "hour": 0,
+            "minute": 0,
+            "truncated": true,
+            "date": {
+              "year": 2026,
               "month": 11,
-              "day": 27
+              "day": 28
             }
           },
           "close": {
