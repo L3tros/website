@@ -2,8 +2,8 @@
   "orte": {
     "moench": {
       "name": "Zum Mönchberger",
-      "stand": "2026-11-28T15:01:33.741Z",
-      "pruefung": "2026-11-28 15:45",
+      "stand": "2026-11-29T15:01:47.304Z",
+      "pruefung": "2026-11-29 10:45",
       "perioden": [
         {
           "open": {
@@ -114,32 +114,69 @@
               "day": 4
             }
           }
-        }
-      ],
-      "sondertage": [
+        },
         {
-          "date": {
-            "year": 2026,
-            "month": 11,
-            "day": 28
+          "open": {
+            "day": 6,
+            "hour": 16,
+            "minute": 0,
+            "date": {
+              "year": 2026,
+              "month": 12,
+              "day": 5
+            }
+          },
+          "close": {
+            "day": 6,
+            "hour": 20,
+            "minute": 0,
+            "date": {
+              "year": 2026,
+              "month": 12,
+              "day": 5
+            }
           }
         }
       ],
+      "sondertage": [],
       "text": [
         "Monday: Closed",
         "Tuesday: 5:00 – 8:00 PM",
         "Wednesday: Closed",
         "Thursday: 5:00 – 8:00 PM",
         "Friday: 5:00 – 9:00 PM",
-        "Saturday: Closed",
+        "Saturday: 4:00 – 8:00 PM",
         "Sunday: 11:00 AM – 1:00 PM, 4:30 – 7:00 PM"
       ]
     },
     "deja": {
       "name": "Déjà Vu",
-      "stand": "2026-11-28T22:08:07.217Z",
-      "pruefung": "2026-11-28 19:45",
+      "stand": "2026-11-29T15:01:47.374Z",
+      "pruefung": "2026-11-29 09:00",
       "perioden": [
+        {
+          "open": {
+            "day": 0,
+            "hour": 0,
+            "minute": 0,
+            "truncated": true,
+            "date": {
+              "year": 2026,
+              "month": 11,
+              "day": 29
+            }
+          },
+          "close": {
+            "day": 0,
+            "hour": 5,
+            "minute": 0,
+            "date": {
+              "year": 2026,
+              "month": 11,
+              "day": 29
+            }
+          }
+        },
         {
           "open": {
             "day": 3,
@@ -196,37 +233,13 @@
             }
           },
           "close": {
-            "day": 5,
-            "hour": 23,
-            "minute": 59,
-            "truncated": true,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 4
-            }
-          }
-        },
-        {
-          "open": {
-            "day": 6,
-            "hour": 0,
-            "minute": 0,
-            "truncated": true,
-            "date": {
-              "year": 2026,
-              "month": 11,
-              "day": 28
-            }
-          },
-          "close": {
             "day": 6,
             "hour": 5,
             "minute": 0,
             "date": {
               "year": 2026,
-              "month": 11,
-              "day": 28
+              "month": 12,
+              "day": 5
             }
           }
         },
@@ -237,18 +250,19 @@
             "minute": 0,
             "date": {
               "year": 2026,
-              "month": 11,
-              "day": 28
+              "month": 12,
+              "day": 5
             }
           },
           "close": {
-            "day": 0,
-            "hour": 5,
-            "minute": 0,
+            "day": 6,
+            "hour": 23,
+            "minute": 59,
+            "truncated": true,
             "date": {
               "year": 2026,
-              "month": 11,
-              "day": 29
+              "month": 12,
+              "day": 5
             }
           }
         }
