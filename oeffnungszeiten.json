@@ -2,8 +2,8 @@
   "orte": {
     "moench": {
       "name": "Zum Mönchberger",
-      "stand": "2026-12-04T22:45:04.119Z",
-      "pruefung": "2026-12-04 16:45",
+      "stand": "2026-12-05T15:12:04.262Z",
+      "pruefung": "2026-12-05 15:45",
       "perioden": [
         {
           "open": {
@@ -48,16 +48,31 @@
               "day": 10
             }
           }
+        },
+        {
+          "open": {
+            "day": 5,
+            "hour": 17,
+            "minute": 0,
+            "date": {
+              "year": 2026,
+              "month": 12,
+              "day": 11
+            }
+          },
+          "close": {
+            "day": 5,
+            "hour": 21,
+            "minute": 0,
+            "date": {
+              "year": 2026,
+              "month": 12,
+              "day": 11
+            }
+          }
         }
       ],
       "sondertage": [
-        {
-          "date": {
-            "year": 2026,
-            "month": 12,
-            "day": 4
-          }
-        },
         {
           "date": {
             "year": 2026,
@@ -78,15 +93,15 @@
         "Tuesday: 5:00 – 8:00 PM",
         "Wednesday: Closed",
         "Thursday: 5:00 – 8:00 PM",
-        "Friday: Closed",
+        "Friday: 5:00 – 9:00 PM",
         "Saturday: Closed",
         "Sunday: Closed"
       ]
     },
     "deja": {
       "name": "Déjà Vu",
-      "stand": "2026-12-04T22:45:04.185Z",
-      "pruefung": "2026-12-04 19:45",
+      "stand": "2026-12-05T15:12:04.348Z",
+      "pruefung": "2026-12-05 09:00",
       "perioden": [
         {
           "open": {
@@ -122,14 +137,13 @@
             }
           },
           "close": {
-            "day": 4,
-            "hour": 23,
-            "minute": 59,
-            "truncated": true,
+            "day": 5,
+            "hour": 0,
+            "minute": 0,
             "date": {
               "year": 2026,
               "month": 12,
-              "day": 10
+              "day": 11
             }
           }
         },
@@ -141,7 +155,31 @@
             "date": {
               "year": 2026,
               "month": 12,
-              "day": 4
+              "day": 11
+            }
+          },
+          "close": {
+            "day": 5,
+            "hour": 23,
+            "minute": 59,
+            "truncated": true,
+            "date": {
+              "year": 2026,
+              "month": 12,
+              "day": 11
+            }
+          }
+        },
+        {
+          "open": {
+            "day": 6,
+            "hour": 0,
+            "minute": 0,
+            "truncated": true,
+            "date": {
+              "year": 2026,
+              "month": 12,
+              "day": 5
             }
           },
           "close": {
