@@ -2,9 +2,53 @@
   "orte": {
     "moench": {
       "name": "Zum Mönchberger",
-      "stand": "2026-12-06T22:23:55.660Z",
-      "pruefung": "2026-12-06 16:15",
+      "stand": "2026-12-07T18:25:49.312Z",
+      "pruefung": "2026-12-07 09:00",
       "perioden": [
+        {
+          "open": {
+            "day": 0,
+            "hour": 11,
+            "minute": 0,
+            "date": {
+              "year": 2026,
+              "month": 12,
+              "day": 13
+            }
+          },
+          "close": {
+            "day": 0,
+            "hour": 13,
+            "minute": 0,
+            "date": {
+              "year": 2026,
+              "month": 12,
+              "day": 13
+            }
+          }
+        },
+        {
+          "open": {
+            "day": 0,
+            "hour": 16,
+            "minute": 30,
+            "date": {
+              "year": 2026,
+              "month": 12,
+              "day": 13
+            }
+          },
+          "close": {
+            "day": 0,
+            "hour": 19,
+            "minute": 0,
+            "date": {
+              "year": 2026,
+              "month": 12,
+              "day": 13
+            }
+          }
+        },
         {
           "open": {
             "day": 2,
@@ -94,15 +138,7 @@
           }
         }
       ],
-      "sondertage": [
-        {
-          "date": {
-            "year": 2026,
-            "month": 12,
-            "day": 6
-          }
-        }
-      ],
+      "sondertage": [],
       "text": [
         "Monday: Closed",
         "Tuesday: 5:00 – 8:00 PM",
@@ -110,37 +146,14 @@
         "Thursday: 5:00 – 8:00 PM",
         "Friday: 5:00 – 9:00 PM",
         "Saturday: 4:00 – 8:00 PM",
-        "Sunday: Closed"
+        "Sunday: 11:00 AM – 1:00 PM, 4:30 – 7:00 PM"
       ]
     },
     "deja": {
       "name": "Déjà Vu",
-      "stand": "2026-12-06T15:14:16.933Z",
-      "pruefung": "2026-12-06 09:00",
+      "stand": "2026-12-07T18:25:49.428Z",
+      "pruefung": "2026-12-07 09:00",
       "perioden": [
-        {
-          "open": {
-            "day": 0,
-            "hour": 0,
-            "minute": 0,
-            "truncated": true,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 6
-            }
-          },
-          "close": {
-            "day": 0,
-            "hour": 5,
-            "minute": 0,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 6
-            }
-          }
-        },
         {
           "open": {
             "day": 3,
@@ -219,14 +232,13 @@
             }
           },
           "close": {
-            "day": 6,
-            "hour": 23,
-            "minute": 59,
-            "truncated": true,
+            "day": 0,
+            "hour": 5,
+            "minute": 0,
             "date": {
               "year": 2026,
               "month": 12,
-              "day": 12
+              "day": 13
             }
           }
         }
