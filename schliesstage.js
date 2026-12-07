@@ -12,7 +12,10 @@
 window.MOENCH_SCHLIESSTAGE = [
   { datum: "2026-11-07", text: "Geschlossene Gesellschaft" },
   { datum: "2026-11-14", text: "Geschlossene Gesellschaft" },
-  { datum: "2026-11-28", text: "Geschlossene Gesellschaft" }
+  { datum: "2026-11-28", text: "Geschlossene Gesellschaft" },
+  { datum: "2026-12-04", text: "Private Veranstaltung" },
+  { datum: "2026-12-05", text: "Private Veranstaltung" },
+  { datum: "2026-12-06", text: "Private Veranstaltung" }
 ];
 
 (function () {

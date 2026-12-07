@@ -15,7 +15,7 @@
   var BANNER_TITEL = "Weihnachtsfeier bei uns?";
   var BANNER_TEXT  = "Firma, Verein oder Familie. Sichert euch jetzt euren Termin im Dezember.";
   var BANNER_KNOPF = "Jetzt anfragen";
-  var BANNER_LINK  = "/restaurant/#kontakt";
+  var BANNER_LINK  = "#kontakt";
 
   if (!AN) return;
   var d = new Date();
@@ -346,12 +346,17 @@
       himmel.innerHTML = '<div class="xmas-sleigh"><div class="bob">' + SCHLITTEN_SVG + '</div></div>';
       hero.insertBefore(himmel, hero.querySelector(".hero-inner"));
 
-      var drift = document.createElement("div");
-      drift.className = "xmas-drift";
-      drift.innerHTML = DRIFT_SVG;
-      hero.appendChild(drift);
+      /* Neue Startseite (seit Dezember 2026): Banner sitzt unten im Startbild,
+         keine Schneekante, damit das Stapeln der Abschnitte nicht stört */
+      var innen = hero.getAttribute("data-xmas") === "innen";
+      if (!innen) {
+        var drift = document.createElement("div");
+        drift.className = "xmas-drift";
+        drift.innerHTML = DRIFT_SVG;
+        hero.appendChild(drift);
+      }
 
-      var banner = document.createElement("section");
+      var banner = document.createElement(innen ? "div" : "section");
       banner.className = "xmas-banner";
       banner.setAttribute("aria-label", "Weihnachtsfeiern");
       banner.innerHTML =
@@ -365,7 +370,9 @@
       var knopf = banner.querySelector("a");
       knopf.textContent = BANNER_KNOPF;
       knopf.href = BANNER_LINK;
-      hero.parentNode.insertBefore(banner, hero.nextSibling);
+      if (innen) hero.appendChild(banner);
+      else hero.parentNode.insertBefore(banner, hero.nextSibling);
+      if (window.__stick) window.__stick();
     }
 
     /* Auswahlseite, Bar-Hälfte: Schnee, Lichterkette, Neon-Schild wie auf dejavuherrenberg.de */
