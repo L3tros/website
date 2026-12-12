@@ -2,8 +2,8 @@
   "orte": {
     "moench": {
       "name": "Zum Mönchberger",
-      "stand": "2026-12-11T22:51:35.663Z",
-      "pruefung": "2026-12-11 16:45",
+      "stand": "2026-12-12T21:32:33.600Z",
+      "pruefung": "2026-12-12 15:45",
       "perioden": [
         {
           "open": {
@@ -101,7 +101,7 @@
             "date": {
               "year": 2026,
               "month": 12,
-              "day": 11
+              "day": 18
             }
           },
           "close": {
@@ -111,7 +111,7 @@
             "date": {
               "year": 2026,
               "month": 12,
-              "day": 11
+              "day": 18
             }
           }
         },
@@ -151,8 +151,8 @@
     },
     "deja": {
       "name": "Déjà Vu",
-      "stand": "2026-12-11T22:51:35.729Z",
-      "pruefung": "2026-12-11 19:45",
+      "stand": "2026-12-12T21:32:33.695Z",
+      "pruefung": "2026-12-12 19:45",
       "perioden": [
         {
           "open": {
@@ -188,14 +188,13 @@
             }
           },
           "close": {
-            "day": 4,
-            "hour": 23,
-            "minute": 59,
-            "truncated": true,
+            "day": 5,
+            "hour": 0,
+            "minute": 0,
             "date": {
               "year": 2026,
               "month": 12,
-              "day": 17
+              "day": 18
             }
           }
         },
@@ -207,7 +206,31 @@
             "date": {
               "year": 2026,
               "month": 12,
-              "day": 11
+              "day": 18
+            }
+          },
+          "close": {
+            "day": 5,
+            "hour": 23,
+            "minute": 59,
+            "truncated": true,
+            "date": {
+              "year": 2026,
+              "month": 12,
+              "day": 18
+            }
+          }
+        },
+        {
+          "open": {
+            "day": 6,
+            "hour": 0,
+            "minute": 0,
+            "truncated": true,
+            "date": {
+              "year": 2026,
+              "month": 12,
+              "day": 12
             }
           },
           "close": {
