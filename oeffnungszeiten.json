@@ -2,8 +2,8 @@
   "orte": {
     "moench": {
       "name": "Zum Mönchberger",
-      "stand": "2026-12-17T17:59:33.949Z",
-      "pruefung": "2026-12-17 16:45",
+      "stand": "2026-12-18T11:57:58.523Z",
+      "pruefung": "2026-12-18 09:00",
       "perioden": [
         {
           "open": {
@@ -79,7 +79,7 @@
             "date": {
               "year": 2026,
               "month": 12,
-              "day": 17
+              "day": 24
             }
           },
           "close": {
@@ -89,7 +89,7 @@
             "date": {
               "year": 2026,
               "month": 12,
-              "day": 17
+              "day": 24
             }
           }
         },
@@ -151,8 +151,8 @@
     },
     "deja": {
       "name": "Déjà Vu",
-      "stand": "2026-12-17T21:57:23.790Z",
-      "pruefung": "2026-12-17 19:45",
+      "stand": "2026-12-18T11:57:58.639Z",
+      "pruefung": "2026-12-18 09:00",
       "perioden": [
         {
           "open": {
@@ -166,14 +166,13 @@
             }
           },
           "close": {
-            "day": 3,
-            "hour": 23,
-            "minute": 59,
-            "truncated": true,
+            "day": 4,
+            "hour": 0,
+            "minute": 0,
             "date": {
               "year": 2026,
               "month": 12,
-              "day": 23
+              "day": 24
             }
           }
         },
@@ -185,17 +184,18 @@
             "date": {
               "year": 2026,
               "month": 12,
-              "day": 17
+              "day": 24
             }
           },
           "close": {
-            "day": 5,
-            "hour": 0,
-            "minute": 0,
+            "day": 4,
+            "hour": 23,
+            "minute": 59,
+            "truncated": true,
             "date": {
               "year": 2026,
               "month": 12,
-              "day": 18
+              "day": 24
             }
           }
         },
