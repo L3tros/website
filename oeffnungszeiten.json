@@ -2,8 +2,8 @@
   "orte": {
     "moench": {
       "name": "Zum Mönchberger",
-      "stand": "2026-12-22T13:28:36.243Z",
-      "pruefung": "2026-12-22 09:00",
+      "stand": "2026-12-22T19:59:19.997Z",
+      "pruefung": "2026-12-22 16:45",
       "perioden": [
         {
           "open": {
@@ -18,7 +18,7 @@
           },
           "close": {
             "day": 0,
-            "hour": 13,
+            "hour": 14,
             "minute": 0,
             "date": {
               "year": 2026,
@@ -62,7 +62,7 @@
           },
           "close": {
             "day": 2,
-            "hour": 20,
+            "hour": 21,
             "minute": 0,
             "date": {
               "year": 2026,
@@ -84,7 +84,7 @@
           },
           "close": {
             "day": 4,
-            "hour": 20,
+            "hour": 21,
             "minute": 0,
             "date": {
               "year": 2026,
@@ -118,7 +118,7 @@
         {
           "open": {
             "day": 6,
-            "hour": 16,
+            "hour": 17,
             "minute": 0,
             "date": {
               "year": 2026,
@@ -128,7 +128,7 @@
           },
           "close": {
             "day": 6,
-            "hour": 20,
+            "hour": 21,
             "minute": 0,
             "date": {
               "year": 2026,
@@ -141,12 +141,12 @@
       "sondertage": [],
       "text": [
         "Monday: Closed",
-        "Tuesday: 5:00 – 8:00 PM",
+        "Tuesday: 5:00 – 9:00 PM",
         "Wednesday: Closed",
-        "Thursday: 5:00 – 8:00 PM",
+        "Thursday: 5:00 – 9:00 PM",
         "Friday: 5:00 – 9:00 PM",
-        "Saturday: 4:00 – 8:00 PM",
-        "Sunday: 11:00 AM – 1:00 PM, 4:30 – 7:00 PM"
+        "Saturday: 5:00 – 9:00 PM",
+        "Sunday: 11:00 AM – 2:00 PM, 4:30 – 7:00 PM"
       ]
     },
     "deja": {
