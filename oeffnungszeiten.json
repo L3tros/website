@@ -2,8 +2,8 @@
   "orte": {
     "moench": {
       "name": "Zum Mönchberger",
-      "stand": "2026-12-23T13:05:07.476Z",
-      "pruefung": "2026-12-23 09:00",
+      "stand": "2026-12-24T13:13:23.056Z",
+      "pruefung": "2026-12-24 09:00",
       "perioden": [
         {
           "open": {
@@ -70,89 +70,45 @@
               "day": 29
             }
           }
-        },
+        }
+      ],
+      "sondertage": [
         {
-          "open": {
-            "day": 4,
-            "hour": 17,
-            "minute": 0,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 24
-            }
-          },
-          "close": {
-            "day": 4,
-            "hour": 21,
-            "minute": 0,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 24
-            }
+          "date": {
+            "year": 2026,
+            "month": 12,
+            "day": 24
           }
         },
         {
-          "open": {
-            "day": 5,
-            "hour": 17,
-            "minute": 0,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 25
-            }
-          },
-          "close": {
-            "day": 5,
-            "hour": 21,
-            "minute": 0,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 25
-            }
+          "date": {
+            "year": 2026,
+            "month": 12,
+            "day": 25
           }
         },
         {
-          "open": {
-            "day": 6,
-            "hour": 17,
-            "minute": 0,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 26
-            }
-          },
-          "close": {
-            "day": 6,
-            "hour": 21,
-            "minute": 0,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 26
-            }
+          "date": {
+            "year": 2026,
+            "month": 12,
+            "day": 26
           }
         }
       ],
-      "sondertage": [],
       "text": [
         "Monday: Closed",
         "Tuesday: 5:00 – 9:00 PM",
         "Wednesday: Closed",
-        "Thursday: 5:00 – 9:00 PM",
-        "Friday: 5:00 – 9:00 PM",
-        "Saturday: 5:00 – 9:00 PM",
+        "Thursday: Closed",
+        "Friday: Closed",
+        "Saturday: Closed",
         "Sunday: 11:00 AM – 2:00 PM, 4:30 – 7:00 PM"
       ]
     },
     "deja": {
       "name": "Déjà Vu",
-      "stand": "2026-12-23T19:35:38.663Z",
-      "pruefung": "2026-12-23 19:45",
+      "stand": "2026-12-24T13:13:23.161Z",
+      "pruefung": "2026-12-24 09:00",
       "perioden": [
         {
           "open": {
@@ -210,14 +166,13 @@
             }
           },
           "close": {
-            "day": 2,
-            "hour": 23,
-            "minute": 59,
-            "truncated": true,
+            "day": 3,
+            "hour": 5,
+            "minute": 0,
             "date": {
               "year": 2026,
               "month": 12,
-              "day": 29
+              "day": 30
             }
           }
         },
@@ -229,7 +184,31 @@
             "date": {
               "year": 2026,
               "month": 12,
-              "day": 23
+              "day": 30
+            }
+          },
+          "close": {
+            "day": 3,
+            "hour": 23,
+            "minute": 59,
+            "truncated": true,
+            "date": {
+              "year": 2026,
+              "month": 12,
+              "day": 30
+            }
+          }
+        },
+        {
+          "open": {
+            "day": 4,
+            "hour": 0,
+            "minute": 0,
+            "truncated": true,
+            "date": {
+              "year": 2026,
+              "month": 12,
+              "day": 24
             }
           },
           "close": {
@@ -315,13 +294,6 @@
           "date": {
             "year": 2026,
             "month": 12,
-            "day": 23
-          }
-        },
-        {
-          "date": {
-            "year": 2026,
-            "month": 12,
             "day": 24
           }
         },
@@ -349,7 +321,7 @@
       ],
       "text": [
         "Monday: 8:00 PM – 5:00 AM",
-        "Tuesday: 8:00 PM – 12:00 AM",
+        "Tuesday: 8:00 PM – 5:00 AM",
         "Wednesday: 8:00 PM – 3:00 AM",
         "Thursday: 10:00 PM – 5:00 AM",
         "Friday: 8:00 PM – 5:00 AM",
