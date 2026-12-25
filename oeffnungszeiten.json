@@ -2,8 +2,8 @@
   "orte": {
     "moench": {
       "name": "Zum Mönchberger",
-      "stand": "2026-12-24T19:32:37.835Z",
-      "pruefung": "2026-12-24 16:45",
+      "stand": "2026-12-25T13:01:42.123Z",
+      "pruefung": "2026-12-25 09:00",
       "perioden": [
         {
           "open": {
@@ -77,13 +77,6 @@
           "date": {
             "year": 2026,
             "month": 12,
-            "day": 24
-          }
-        },
-        {
-          "date": {
-            "year": 2026,
-            "month": 12,
             "day": 25
           }
         },
@@ -92,6 +85,13 @@
             "year": 2026,
             "month": 12,
             "day": 26
+          }
+        },
+        {
+          "date": {
+            "year": 2026,
+            "month": 12,
+            "day": 31
           }
         }
       ],
@@ -107,8 +107,8 @@
     },
     "deja": {
       "name": "Déjà Vu",
-      "stand": "2026-12-24T19:32:37.930Z",
-      "pruefung": "2026-12-24 19:45",
+      "stand": "2026-12-25T13:01:42.216Z",
+      "pruefung": "2026-12-25 09:00",
       "perioden": [
         {
           "open": {
@@ -188,49 +188,26 @@
             }
           },
           "close": {
-            "day": 3,
-            "hour": 23,
-            "minute": 59,
-            "truncated": true,
+            "day": 4,
+            "hour": 5,
+            "minute": 0,
             "date": {
               "year": 2026,
               "month": 12,
-              "day": 30
+              "day": 31
             }
           }
         },
         {
           "open": {
-            "day": 4,
+            "day": 5,
             "hour": 0,
             "minute": 0,
             "truncated": true,
             "date": {
               "year": 2026,
               "month": 12,
-              "day": 24
-            }
-          },
-          "close": {
-            "day": 4,
-            "hour": 3,
-            "minute": 0,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 24
-            }
-          }
-        },
-        {
-          "open": {
-            "day": 4,
-            "hour": 22,
-            "minute": 0,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 24
+              "day": 25
             }
           },
           "close": {
@@ -294,7 +271,7 @@
           "date": {
             "year": 2026,
             "month": 12,
-            "day": 24
+            "day": 25
           }
         },
         {
@@ -317,14 +294,28 @@
             "month": 12,
             "day": 29
           }
+        },
+        {
+          "date": {
+            "year": 2026,
+            "month": 12,
+            "day": 30
+          }
+        },
+        {
+          "date": {
+            "year": 2026,
+            "month": 12,
+            "day": 31
+          }
         }
       ],
       "text": [
         "Monday: 8:00 PM – 5:00 AM",
         "Tuesday: 8:00 PM – 5:00 AM",
-        "Wednesday: 8:00 PM – 3:00 AM",
-        "Thursday: 10:00 PM – 5:00 AM",
-        "Friday: 8:00 PM – 5:00 AM",
+        "Wednesday: 8:00 PM – 5:00 AM",
+        "Thursday: Closed",
+        "Friday: 12:00 – 5:00 AM, 8:00 PM – 5:00 AM",
         "Saturday: 8:00 PM – 5:00 AM",
         "Sunday: 8:00 PM – 5:00 AM"
       ]
