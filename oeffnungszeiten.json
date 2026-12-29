@@ -2,8 +2,8 @@
   "orte": {
     "moench": {
       "name": "Zum Mönchberger",
-      "stand": "2026-12-29T14:31:39.825Z",
-      "pruefung": "2026-12-29 09:00",
+      "stand": "2026-12-29T21:35:02.222Z",
+      "pruefung": "2026-12-29 16:45",
       "perioden": [
         {
           "open": {
@@ -51,50 +51,6 @@
         },
         {
           "open": {
-            "day": 2,
-            "hour": 17,
-            "minute": 0,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 29
-            }
-          },
-          "close": {
-            "day": 2,
-            "hour": 21,
-            "minute": 0,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 29
-            }
-          }
-        },
-        {
-          "open": {
-            "day": 5,
-            "hour": 17,
-            "minute": 0,
-            "date": {
-              "year": 2027,
-              "month": 1,
-              "day": 1
-            }
-          },
-          "close": {
-            "day": 5,
-            "hour": 21,
-            "minute": 0,
-            "date": {
-              "year": 2027,
-              "month": 1,
-              "day": 1
-            }
-          }
-        },
-        {
-          "open": {
             "day": 6,
             "hour": 17,
             "minute": 0,
@@ -121,16 +77,30 @@
           "date": {
             "year": 2026,
             "month": 12,
+            "day": 29
+          }
+        },
+        {
+          "date": {
+            "year": 2026,
+            "month": 12,
             "day": 31
+          }
+        },
+        {
+          "date": {
+            "year": 2027,
+            "month": 1,
+            "day": 1
           }
         }
       ],
       "text": [
         "Monday: Closed",
-        "Tuesday: 5:00 – 9:00 PM",
+        "Tuesday: Closed",
         "Wednesday: Closed",
         "Thursday: Closed",
-        "Friday: 5:00 – 9:00 PM",
+        "Friday: Closed",
         "Saturday: 5:00 – 9:00 PM",
         "Sunday: 11:00 AM – 2:00 PM, 4:30 – 7:00 PM"
       ]
