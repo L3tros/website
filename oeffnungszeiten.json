@@ -2,8 +2,8 @@
   "orte": {
     "moench": {
       "name": "Zum Mönchberger",
-      "stand": "2026-12-28T15:33:20.480Z",
-      "pruefung": "2026-12-28 09:00",
+      "stand": "2026-12-29T14:31:39.825Z",
+      "pruefung": "2026-12-29 09:00",
       "perioden": [
         {
           "open": {
@@ -137,41 +137,19 @@
     },
     "deja": {
       "name": "Déjà Vu",
-      "stand": "2026-12-28T15:33:20.547Z",
-      "pruefung": "2026-12-28 09:00",
+      "stand": "2026-12-29T14:31:39.896Z",
+      "pruefung": "2026-12-29 09:00",
       "perioden": [
         {
           "open": {
-            "day": 1,
+            "day": 2,
             "hour": 0,
             "minute": 0,
             "truncated": true,
             "date": {
               "year": 2026,
               "month": 12,
-              "day": 28
-            }
-          },
-          "close": {
-            "day": 1,
-            "hour": 5,
-            "minute": 0,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 28
-            }
-          }
-        },
-        {
-          "open": {
-            "day": 1,
-            "hour": 20,
-            "minute": 0,
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 28
+              "day": 29
             }
           },
           "close": {
@@ -257,13 +235,6 @@
           "date": {
             "year": 2026,
             "month": 12,
-            "day": 28
-          }
-        },
-        {
-          "date": {
-            "year": 2026,
-            "month": 12,
             "day": 29
           }
         },
@@ -290,8 +261,8 @@
         }
       ],
       "text": [
-        "Monday: 12:00 – 5:00 AM, 8:00 PM – 5:00 AM",
-        "Tuesday: 8:00 PM – 5:00 AM",
+        "Monday: Closed",
+        "Tuesday: 12:00 – 5:00 AM, 8:00 PM – 5:00 AM",
         "Wednesday: 8:00 PM – 5:00 AM",
         "Thursday: Closed",
         "Friday: Closed",
