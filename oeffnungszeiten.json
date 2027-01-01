@@ -2,8 +2,8 @@
   "orte": {
     "moench": {
       "name": "Zum Mönchberger",
-      "stand": "2026-12-31T20:46:43.626Z",
-      "pruefung": "2026-12-31 16:45",
+      "stand": "2027-01-01T14:29:31.574Z",
+      "pruefung": "2027-01-01 09:00",
       "perioden": [
         {
           "open": {
@@ -119,13 +119,6 @@
       "sondertage": [
         {
           "date": {
-            "year": 2026,
-            "month": 12,
-            "day": 31
-          }
-        },
-        {
-          "date": {
             "year": 2027,
             "month": 1,
             "day": 1
@@ -136,6 +129,13 @@
             "year": 2027,
             "month": 1,
             "day": 6
+          }
+        },
+        {
+          "date": {
+            "year": 2027,
+            "month": 1,
+            "day": 7
           }
         }
       ],
@@ -151,29 +151,29 @@
     },
     "deja": {
       "name": "Déjà Vu",
-      "stand": "2026-12-31T20:46:43.690Z",
-      "pruefung": "2026-12-31 19:45",
+      "stand": "2027-01-01T14:29:31.659Z",
+      "pruefung": "2027-01-01 09:00",
       "perioden": [
         {
           "open": {
             "day": 4,
-            "hour": 0,
+            "hour": 20,
             "minute": 0,
-            "truncated": true,
             "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 31
+              "year": 2027,
+              "month": 1,
+              "day": 7
             }
           },
           "close": {
             "day": 4,
-            "hour": 5,
-            "minute": 0,
+            "hour": 23,
+            "minute": 59,
+            "truncated": true,
             "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 31
+              "year": 2027,
+              "month": 1,
+              "day": 7
             }
           }
         },
@@ -203,13 +203,6 @@
       "sondertage": [
         {
           "date": {
-            "year": 2026,
-            "month": 12,
-            "day": 31
-          }
-        },
-        {
-          "date": {
             "year": 2027,
             "month": 1,
             "day": 1
@@ -227,7 +220,7 @@
         "Monday: Closed",
         "Tuesday: Closed",
         "Wednesday: Closed",
-        "Thursday: 12:00 – 5:00 AM",
+        "Thursday: 8:00 PM – 12:00 AM",
         "Friday: Closed",
         "Saturday: 8:00 PM – 5:00 AM",
         "Sunday: Closed"
