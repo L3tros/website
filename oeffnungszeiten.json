@@ -2,8 +2,8 @@
   "orte": {
     "moench": {
       "name": "Zum Mönchberger",
-      "stand": "2027-01-01T14:29:31.574Z",
-      "pruefung": "2027-01-01 09:00",
+      "stand": "2027-01-01T21:26:13.215Z",
+      "pruefung": "2027-01-01 16:45",
       "perioden": [
         {
           "open": {
@@ -151,8 +151,8 @@
     },
     "deja": {
       "name": "Déjà Vu",
-      "stand": "2027-01-01T14:29:31.659Z",
-      "pruefung": "2027-01-01 09:00",
+      "stand": "2027-01-01T21:26:13.286Z",
+      "pruefung": "2027-01-01 19:45",
       "perioden": [
         {
           "open": {
