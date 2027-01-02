@@ -2,8 +2,8 @@
   "orte": {
     "moench": {
       "name": "Zum Mönchberger",
-      "stand": "2027-01-01T21:26:13.215Z",
-      "pruefung": "2027-01-01 16:45",
+      "stand": "2027-01-02T12:59:28.725Z",
+      "pruefung": "2027-01-02 09:00",
       "perioden": [
         {
           "open": {
@@ -106,7 +106,7 @@
           },
           "close": {
             "day": 6,
-            "hour": 21,
+            "hour": 19,
             "minute": 0,
             "date": {
               "year": 2027,
@@ -121,7 +121,7 @@
           "date": {
             "year": 2027,
             "month": 1,
-            "day": 1
+            "day": 2
           }
         },
         {
@@ -137,6 +137,13 @@
             "month": 1,
             "day": 7
           }
+        },
+        {
+          "date": {
+            "year": 2027,
+            "month": 1,
+            "day": 8
+          }
         }
       ],
       "text": [
@@ -145,35 +152,101 @@
         "Wednesday: 10:00 AM – 4:00 PM",
         "Thursday: Closed",
         "Friday: Closed",
-        "Saturday: 5:00 – 9:00 PM",
+        "Saturday: 5:00 – 7:00 PM",
         "Sunday: 11:00 AM – 2:00 PM, 4:30 – 7:00 PM"
       ]
     },
     "deja": {
       "name": "Déjà Vu",
-      "stand": "2027-01-01T21:26:13.286Z",
-      "pruefung": "2027-01-01 19:45",
+      "stand": "2027-01-02T12:59:28.839Z",
+      "pruefung": "2027-01-02 09:00",
       "perioden": [
         {
           "open": {
-            "day": 4,
+            "day": 0,
             "hour": 20,
             "minute": 0,
             "date": {
               "year": 2027,
               "month": 1,
-              "day": 7
+              "day": 3
             }
           },
           "close": {
-            "day": 4,
+            "day": 1,
+            "hour": 3,
+            "minute": 0,
+            "date": {
+              "year": 2027,
+              "month": 1,
+              "day": 4
+            }
+          }
+        },
+        {
+          "open": {
+            "day": 1,
+            "hour": 20,
+            "minute": 0,
+            "date": {
+              "year": 2027,
+              "month": 1,
+              "day": 4
+            }
+          },
+          "close": {
+            "day": 2,
+            "hour": 3,
+            "minute": 0,
+            "date": {
+              "year": 2027,
+              "month": 1,
+              "day": 5
+            }
+          }
+        },
+        {
+          "open": {
+            "day": 2,
+            "hour": 20,
+            "minute": 0,
+            "date": {
+              "year": 2027,
+              "month": 1,
+              "day": 5
+            }
+          },
+          "close": {
+            "day": 3,
+            "hour": 5,
+            "minute": 0,
+            "date": {
+              "year": 2027,
+              "month": 1,
+              "day": 6
+            }
+          }
+        },
+        {
+          "open": {
+            "day": 5,
+            "hour": 20,
+            "minute": 0,
+            "date": {
+              "year": 2027,
+              "month": 1,
+              "day": 8
+            }
+          },
+          "close": {
+            "day": 5,
             "hour": 23,
             "minute": 59,
             "truncated": true,
             "date": {
               "year": 2027,
               "month": 1,
-              "day": 7
+              "day": 8
             }
           }
         },
@@ -205,7 +278,21 @@
           "date": {
             "year": 2027,
             "month": 1,
-            "day": 1
+            "day": 3
+          }
+        },
+        {
+          "date": {
+            "year": 2027,
+            "month": 1,
+            "day": 4
+          }
+        },
+        {
+          "date": {
+            "year": 2027,
+            "month": 1,
+            "day": 5
           }
         },
         {
@@ -214,16 +301,23 @@
             "month": 1,
             "day": 6
           }
+        },
+        {
+          "date": {
+            "year": 2027,
+            "month": 1,
+            "day": 7
+          }
         }
       ],
       "text": [
-        "Monday: Closed",
-        "Tuesday: Closed",
+        "Monday: 8:00 PM – 3:00 AM",
+        "Tuesday: 8:00 PM – 5:00 AM",
         "Wednesday: Closed",
-        "Thursday: 8:00 PM – 12:00 AM",
-        "Friday: Closed",
+        "Thursday: Closed",
+        "Friday: 8:00 PM – 12:00 AM",
         "Saturday: 8:00 PM – 5:00 AM",
-        "Sunday: Closed"
+        "Sunday: 8:00 PM – 3:00 AM"
       ]
     }
   }
